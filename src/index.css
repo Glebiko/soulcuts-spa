@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Raleway-Regular';
+  src: url('./assets/fonts/Raleway-Regular.woff2') format('woff2');
+}
+
+@theme {
+  --font-raleway: 'Raleway-Regular', sans-serif;
+}
+
+body {
+  background-color: #000000;
+  margin: 0;
+  overflow-x: hidden;
+}
