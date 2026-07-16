@@ -5,7 +5,7 @@ import { FaInstagram, FaYoutube } from 'react-icons/fa';
 export default function ContactsPage() {
   return (
     <div className="w-full max-w-4xl flex flex-col animate-fade-in px-4 py-8">
-      <h2 className="text-4xl md:text-6xl font-black tracking-tighter uppercase mb-12 text-center md:text-left border-b border-gray-800 pb-6">
+      <h2 className="text-4xl md:text-6xl font-black tracking-normal uppercase mb-12 text-center md:text-left border-b border-gray-800 pb-6">
         Контакти
       </h2>
       
@@ -42,7 +42,7 @@ export default function ContactsPage() {
             </div>
             <div className="pt-1">
               <h3 className="font-bold text-sm uppercase text-gray-500 mb-1 tracking-widest">Графік роботи</h3>
-              <a href="https://t.me/+voK9HTGqHdczNzhi" target="_blank" rel="noreferrer" className="text-lg font-medium text-blue-400 hover:text-blue-300 transition-colors">
+              <a href="https://t.me/+voK9HTGqHdczNzhi" target="_blank" rel="noreferrer" className="text-lg font-medium text-white hover:text-blue-300 transition-colors">
                 Дізнатись у Telegram
               </a>
             </div>

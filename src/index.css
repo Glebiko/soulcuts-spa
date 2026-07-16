@@ -10,6 +10,14 @@
 }
 
 body {
+  /* background-image: url('../src/assets/images/main-bg.webp'); */
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url('../src/assets/images/logo-bg2.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   background-color: #000000;
   margin: 0;
   overflow-x: hidden;

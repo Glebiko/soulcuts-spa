@@ -5,20 +5,20 @@ export default function HomePage() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="w-full max-w-4xl flex flex-col items-center text-center animate-fade-in px-4 py-12">
-      <h1 className="flex-column justify-center items-center text-5xl md:text-8xl font-thin tracking-wide uppercase mb-6 leading-none">
+    <div className="flex flex-col items-center w-full max-w-4xl px-4 py-12 text-center animate-fade-in">
+      <h1 className="items-center justify-center mb-6 text-5xl font-thin leading-none tracking-wide uppercase flex-column md:text-8xl">
         Чоловіча <LogoAnimation /> Перукарня
       </h1>
 
-      <p className="text-gray-400 max-w-md mx-auto mb-10 text-sm md:text-base uppercase tracking-widest">
+      <p className="max-w-md mx-auto mb-10 text-sm tracking-widest text-gray-400 uppercase md:text-base">
         Місце, де створюють стиль та поважають традіції.
       </p>
 
-      <div className="flex flex-col sm:flex-row gap-4 w-full max-w-md">
+      <div className="flex flex-col w-full max-w-md gap-4 sm:flex-row">
         {/* КНОПКА ОТКРЫТИЯ МОДАЛКИ */}
         <button
           onClick={() => setOpen(true)}
-          className="w-full bg-white text-black py-4 px-6 font-bold uppercase tracking-widest text-sm hover:bg-gray-200 transition-colors shadow-lg shadow-white/10 active:scale-95 text-center">
+          className="flex items-center justify-center w-full px-6 py-4 text-sm font-bold tracking-widest text-center text-black uppercase transition-colors bg-white cursor-pointer hover:bg-transparent hover:text-white">
           Записатися на стрижку
         </button>
 
@@ -26,7 +26,7 @@ export default function HomePage() {
           href="https://youtube.com/@idemnabukvy"
           target="_blank"
           rel="noreferrer"
-          className="w-full border border-gray-600 text-white py-4 px-6 font-bold uppercase tracking-widest text-sm hover:border-white hover:bg-white/5 transition-colors active:scale-95 text-center">
+          className="flex items-center justify-center w-full px-6 py-4 text-sm font-bold tracking-widest text-center text-white uppercase transition-colors border border-gray-600 hover:border-white hover:bg-white/5 active:scale-95">
           Ідем на букви
         </a>
       </div>
@@ -34,7 +34,7 @@ export default function HomePage() {
       {/* MODAL */}
       {open && (
         <div
-          className="fixed inset-0 bg-black/80 flex items-center justify-center z-50"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80"
           onClick={() => setOpen(false)}>
           <div
             className="bg-black w-[95%] max-w-3xl h-[75vh] rounded-xl overflow-hidden relative border border-gray-800"
@@ -42,7 +42,7 @@ export default function HomePage() {
             {/* close button */}
             <button
               onClick={() => setOpen(false)}
-              className="absolute top-3 right-3 bg-white text-black px-3 py-1 text-sm font-bold rounded">
+              className="absolute px-3 py-1 text-sm font-bold text-black bg-white rounded top-3 right-3">
               ✕
             </button>
 
